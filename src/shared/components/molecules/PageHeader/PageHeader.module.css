@@ -1,0 +1,21 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.number {
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  max-width: 38rem;
+  margin-top: 1.5rem;
+}
+
+.aside {
+  padding-bottom: 0.5rem;
+}

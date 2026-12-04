@@ -1,0 +1,19 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--foreground);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.sm {
+  padding: 0.3rem 0.625rem;
+  font-size: var(--text-xs);
+}
+
+.md {
+  padding: 0.5rem 1rem;
+  font-size: var(--text-sm);
+}

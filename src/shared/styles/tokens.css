@@ -1,0 +1,76 @@
+/*
+ * Design tokens. Components must use these semantic tokens instead of raw colors.
+ *
+ * Breakpoints (CSS custom properties can't be used inside media queries,
+ * so these values are written literally in each module):
+ *   sm  40rem  (640px)
+ *   md  48rem  (768px)
+ *   lg  64rem  (1024px)
+ */
+
+:root {
+  /* Color — light (default) */
+  --background: oklch(0.977 0.006 95);
+  --foreground: oklch(0.21 0.01 90);
+  --card: oklch(0.992 0.004 95);
+  --primary: oklch(0.58 0.16 148);
+  --primary-foreground: oklch(0.985 0.01 95);
+  --secondary: oklch(0.945 0.008 95);
+  --muted: oklch(0.945 0.008 95);
+  --muted-foreground: oklch(0.53 0.012 90);
+  --border: oklch(0.88 0.008 95);
+  --input: oklch(0.88 0.008 95);
+  --ink: oklch(0.19 0.008 90);
+  --ink-foreground: oklch(0.97 0.006 95);
+  --ink-muted: oklch(0.72 0.008 90);
+  --ink-border: oklch(1 0 0 / 10%);
+  --destructive: oklch(0.577 0.245 27.325);
+
+  /* Pixel-art accents */
+  --pixel-red: oklch(0.6 0.22 27);
+  --pixel-blue: oklch(0.6 0.17 255);
+  --pixel-yellow: oklch(0.85 0.16 90);
+  --pixel-green: var(--primary);
+
+  /* Typography */
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-pixel: 'Press Start 2P', var(--font-mono);
+  --text-label-xs: 0.625rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --tracking-label: 0.2em;
+
+  /* Layout */
+  --container-max: 72rem;
+  --gutter: 1.5rem;
+  --radius: 0.25rem;
+
+  /* Effects */
+  --shadow-color: var(--ink);
+  --shadow-pixel: 4px 4px 0 0 var(--shadow-color);
+  --step-transition: 120ms steps(2, end);
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --background: oklch(0.19 0.008 90);
+  --foreground: oklch(0.97 0.006 95);
+  --card: oklch(0.23 0.008 90);
+  --primary: oklch(0.68 0.17 148);
+  --primary-foreground: oklch(0.19 0.008 90);
+  --secondary: oklch(0.26 0.008 90);
+  --muted: oklch(0.26 0.008 90);
+  --muted-foreground: oklch(0.72 0.01 90);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 15%);
+  --ink: oklch(0.15 0.006 90);
+  --ink-border: oklch(1 0 0 / 12%);
+
+  --shadow-color: var(--primary);
+  --shadow-pixel: 4px 4px 0 0 var(--shadow-color);
+
+  color-scheme: dark;
+}

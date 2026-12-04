@@ -1,0 +1,29 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  line-height: 1.4;
+  transition:
+    transform var(--step-transition),
+    box-shadow var(--step-transition);
+}
+
+.button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pixel);
+}
+
+.button:active {
+  transform: none;
+  box-shadow: none;
+}
+
+.prompt {
+  font-size: var(--text-xs);
+}

@@ -1,0 +1,47 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  transition: color 150ms ease;
+}
+
+.icon {
+  transition: transform var(--step-transition);
+}
+
+.right:hover .icon {
+  transform: translateX(3px);
+}
+
+.left:hover .icon {
+  transform: translateX(-3px);
+}
+
+.underline {
+  color: var(--foreground);
+}
+
+.underline .text {
+  text-decoration: underline;
+  text-decoration-color: var(--muted-foreground);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.4em;
+}
+
+.underline:hover {
+  color: var(--primary);
+}
+
+.underline:hover .text {
+  text-decoration-color: currentColor;
+}
+
+.muted {
+  color: var(--muted-foreground);
+}
+
+.muted:hover {
+  color: var(--foreground);
+}

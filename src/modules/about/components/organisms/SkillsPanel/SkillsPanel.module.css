@@ -1,0 +1,25 @@
+.panel {
+  display: grid;
+  gap: 4rem;
+}
+
+.heading {
+  margin-bottom: 1.5rem;
+}
+
+.expertise {
+  display: grid;
+  column-gap: 3rem;
+}
+
+.skill {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--text-sm);
+}
+
+@media (min-width: 40rem) {
+  .expertise {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

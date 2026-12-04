@@ -1,0 +1,13 @@
+.page {
+  padding-block: 5rem 6rem;
+}
+
+.code {
+  margin-block: 2rem 0.5rem;
+  font-family: var(--font-pixel);
+}
+
+.description {
+  max-width: 32rem;
+  margin-block: 1rem 2.5rem;
+}

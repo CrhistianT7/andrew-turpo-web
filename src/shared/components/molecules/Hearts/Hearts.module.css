@@ -1,0 +1,16 @@
+.hearts {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.red {
+  color: var(--pixel-red);
+}
+
+.primary {
+  color: var(--primary);
+}
+
+.muted {
+  color: var(--border);
+}

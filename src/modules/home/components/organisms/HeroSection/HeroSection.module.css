@@ -1,0 +1,112 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'art'
+    'intro'
+    'details';
+  gap: 3rem;
+  padding-block: 2.5rem 4.5rem;
+}
+
+.scroll {
+  display: none;
+  grid-area: scroll;
+}
+
+.art {
+  grid-area: art;
+  display: flex;
+  justify-content: center;
+}
+
+.console {
+  width: min(100%, 11rem);
+}
+
+.intro {
+  grid-area: intro;
+}
+
+.name {
+  margin-top: 1rem;
+}
+
+.role {
+  margin-top: 0.5rem;
+  color: var(--primary);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.description {
+  max-width: 30rem;
+  margin-block: 1.75rem 2.25rem;
+}
+
+.details {
+  grid-area: details;
+  display: grid;
+  gap: 2rem;
+  justify-items: start;
+}
+
+.info {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.email {
+  transition: color 150ms ease;
+}
+
+.email:hover {
+  color: var(--primary);
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    grid-template-areas:
+      'art intro'
+      'details details';
+    align-items: center;
+    padding-block: 4rem 6rem;
+  }
+
+  .console {
+    width: min(100%, 13rem);
+  }
+
+  .info {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .hero {
+    grid-template-columns: auto minmax(0, 0.85fr) minmax(0, 1.35fr) minmax(0, 0.85fr);
+    grid-template-areas: 'scroll art intro details';
+    align-items: start;
+    column-gap: 2.5rem;
+    padding-block: 4.5rem 7rem;
+  }
+
+  .scroll {
+    display: flex;
+  }
+
+  .art {
+    padding-top: 1rem;
+  }
+
+  .console {
+    width: min(100%, 13.5rem);
+  }
+
+  .info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,17 @@
+.intro {
+  max-width: 28rem;
+}
+
+.lead {
+  font-weight: 500;
+}
+
+.note {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.bullet {
+  margin-top: 0.45rem;
+}

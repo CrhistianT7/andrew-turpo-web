@@ -1,0 +1,33 @@
+.details {
+  display: grid;
+  justify-items: start;
+  gap: 2.5rem;
+}
+
+.list {
+  display: grid;
+  gap: 2rem;
+}
+
+.row {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.row dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.email {
+  text-decoration: underline;
+  text-decoration-color: var(--muted-foreground);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.4em;
+  transition: color 150ms ease;
+}
+
+.email:hover {
+  color: var(--primary);
+  text-decoration-color: currentColor;
+}

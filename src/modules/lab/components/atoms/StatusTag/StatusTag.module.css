@@ -1,0 +1,8 @@
+.tag {
+  display: inline-block;
+  color: var(--primary);
+  font-family: var(--font-pixel);
+  font-size: var(--text-label-xs);
+  line-height: 1.6;
+  text-transform: uppercase;
+}

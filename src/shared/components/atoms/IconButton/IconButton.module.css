@@ -1,0 +1,24 @@
+.button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--foreground);
+  transition:
+    border-color 150ms ease,
+    transform var(--step-transition),
+    box-shadow var(--step-transition);
+}
+
+.button:hover {
+  border-color: var(--foreground);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pixel);
+}
+
+.button:active {
+  transform: none;
+  box-shadow: none;
+}

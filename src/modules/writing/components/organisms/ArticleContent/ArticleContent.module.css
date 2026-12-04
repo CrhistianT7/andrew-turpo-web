@@ -1,0 +1,18 @@
+.article {
+  max-width: 44rem;
+}
+
+.header {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  margin-block: 0.75rem 1.25rem;
+}
+
+.body {
+  display: grid;
+  gap: 1.5rem;
+  padding-top: 2.5rem;
+}

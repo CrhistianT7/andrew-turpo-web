@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F9F7F3" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Press+Start+2P&display=swap"
+    />
+    <script>
+      // Applies the persisted theme before first paint to avoid a flash.
+      // Key must match STORAGE_KEYS.theme in src/shared/config/storage.ts.
+      (function () {
+        var root = document.documentElement;
+        try {
+          var raw = localStorage.getItem('at-theme');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var theme = parsed && parsed.state ? parsed.state.theme : null;
+          if (theme !== 'light' && theme !== 'dark') {
+            theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          root.dataset.theme = theme;
+        } catch (e) {
+          root.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <!-- Replaced per route by scripts/prerender.mjs (title, description, canonical, OG…). -->
+    <title>Andrew Turpo — Software Engineer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

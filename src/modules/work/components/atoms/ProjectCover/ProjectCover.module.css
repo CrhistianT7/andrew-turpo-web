@@ -1,0 +1,34 @@
+.cover {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  border: 1px solid var(--border);
+  background: var(--secondary);
+}
+
+.image {
+  object-fit: cover;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  color: var(--muted-foreground);
+  font-family: var(--font-pixel);
+  text-align: center;
+  line-height: 1.6;
+}
+
+.md {
+  font-size: var(--text-label-xs);
+}
+
+.lg {
+  font-size: var(--text-xs);
+}
+
+@media (min-width: 64rem) {
+  .md {
+    font-size: var(--text-xs);
+  }
+}

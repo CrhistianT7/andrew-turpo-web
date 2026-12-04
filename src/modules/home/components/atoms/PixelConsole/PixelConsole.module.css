@@ -1,0 +1,37 @@
+.console {
+  display: block;
+  width: 100%;
+  height: auto;
+  animation: idle 1.6s steps(1, end) infinite;
+}
+
+.outline {
+  fill: var(--foreground);
+}
+
+.body {
+  fill: var(--card);
+}
+
+.red {
+  fill: var(--pixel-red);
+}
+
+.green {
+  fill: var(--pixel-green);
+}
+
+.blue {
+  fill: var(--pixel-blue);
+}
+
+.yellow {
+  fill: var(--pixel-yellow);
+}
+
+/* Two-frame idle bounce, like a sprite animation. */
+@keyframes idle {
+  50% {
+    transform: translateY(-3px);
+  }
+}

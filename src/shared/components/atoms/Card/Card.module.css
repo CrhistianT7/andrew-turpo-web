@@ -1,0 +1,26 @@
+.card {
+  position: relative;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.interactive {
+  transition:
+    border-color 150ms ease,
+    transform var(--step-transition),
+    box-shadow var(--step-transition);
+}
+
+.interactive:hover {
+  border-color: var(--foreground);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-pixel);
+}
+
+@media (min-width: 64rem) {
+  .card {
+    padding: 1.75rem;
+  }
+}

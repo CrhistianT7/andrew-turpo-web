@@ -1,0 +1,29 @@
+.item {
+  display: inline-flex;
+  gap: 0.6rem;
+  /* Overridable by the container (e.g. the mobile menu panel). */
+  padding-block: var(--nav-item-padding, 0.5rem);
+  border-bottom: 2px solid transparent;
+  font-size: var(--nav-item-size, var(--text-sm));
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: border-color 150ms ease;
+}
+
+.number {
+  color: var(--primary);
+}
+
+.label {
+  color: var(--muted-foreground);
+  transition: color 150ms ease;
+}
+
+.item:hover .label,
+.active .label {
+  color: var(--foreground);
+}
+
+.active {
+  border-bottom-color: var(--primary);
+}

@@ -1,0 +1,20 @@
+.list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  font-size: var(--text-sm);
+}
+
+.value {
+  font-weight: 700;
+}
+
+.label {
+  color: var(--muted-foreground);
+}

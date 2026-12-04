@@ -1,0 +1,6 @@
+.note {
+  display: grid;
+  justify-items: start;
+  gap: 2rem;
+  padding: 2rem;
+}

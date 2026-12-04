@@ -1,0 +1,57 @@
+/* The footer re-scopes the semantic tokens so nested atoms adapt to the ink surface. */
+.footer {
+  --foreground: var(--ink-foreground);
+  --muted-foreground: var(--ink-muted);
+  --border: var(--ink-border);
+  --shadow-pixel: 4px 4px 0 0 oklch(1 0 0 / 22%);
+
+  background: var(--ink);
+  color: var(--ink-foreground);
+}
+
+.cta {
+  padding-block: 5.5rem 5rem;
+}
+
+.eyebrow {
+  margin-top: 2rem;
+}
+
+.title {
+  max-width: 40rem;
+  margin-block: 0.75rem 2.5rem;
+}
+
+.bar {
+  border-top: 1px solid var(--ink-border);
+}
+
+.barInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+}
+
+.socials {
+  display: flex;
+  gap: 2rem;
+}
+
+.social {
+  color: var(--ink-muted);
+  font-size: var(--text-xs);
+  transition: color 150ms ease;
+}
+
+.social:hover {
+  color: var(--ink-foreground);
+}
+
+@media (min-width: 64rem) {
+  .cta {
+    padding-block: 7rem 6rem;
+  }
+}

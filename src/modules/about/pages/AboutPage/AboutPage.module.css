@@ -1,0 +1,11 @@
+.columns {
+  display: grid;
+  gap: 4rem;
+}
+
+@media (min-width: 64rem) {
+  .columns {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 5rem;
+  }
+}

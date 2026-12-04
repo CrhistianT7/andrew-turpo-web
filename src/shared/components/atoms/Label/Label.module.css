@@ -1,0 +1,36 @@
+.label {
+  display: block;
+  font-weight: 500;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+}
+
+span.label {
+  display: inline-block;
+}
+
+.xs {
+  font-size: var(--text-label-xs);
+}
+
+.sm {
+  font-size: var(--text-xs);
+  letter-spacing: 0.18em;
+}
+
+.muted {
+  color: var(--muted-foreground);
+}
+
+.primary {
+  color: var(--primary);
+}
+
+.foreground {
+  color: var(--foreground);
+}
+
+.inherit {
+  color: inherit;
+}

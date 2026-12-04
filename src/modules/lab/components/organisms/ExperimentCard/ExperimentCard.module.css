@@ -1,0 +1,13 @@
+.card {
+  height: 100%;
+}
+
+.title {
+  margin-block: 1.5rem 0.75rem;
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}

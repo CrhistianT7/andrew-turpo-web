@@ -1,0 +1,104 @@
+.header {
+  position: relative;
+  z-index: 20;
+  padding-block: 1.5rem;
+  background: var(--background);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: 'logo nav actions';
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.logo {
+  grid-area: logo;
+}
+
+.nav {
+  grid-area: nav;
+  justify-self: center;
+}
+
+.list {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.actions {
+  grid-area: actions;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.menuButton {
+  grid-area: menu;
+  display: none;
+}
+
+/* Below lg: hamburger button + full-screen panel. */
+@media (max-width: 63.99rem) {
+  .header {
+    padding-block: 1rem;
+  }
+
+  .inner {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'logo actions menu';
+    gap: 0.5rem;
+  }
+
+  .actions {
+    justify-self: end;
+  }
+
+  .menuButton {
+    display: inline-grid;
+  }
+
+  .nav {
+    display: none;
+    /* Reset the desktop centering, which would shrink the fixed panel to its content. */
+    justify-self: stretch;
+    position: fixed;
+    /* Header height: 1rem padding + 3rem logo + 1rem padding. */
+    inset: 5rem 0 0;
+    overflow-y: auto;
+    padding: 0.5rem var(--gutter) 2rem;
+    border-top: 1px solid var(--border);
+    background: var(--background);
+  }
+
+  .navOpen {
+    display: block;
+    animation: reveal 200ms steps(4, end);
+  }
+
+  .list {
+    --nav-item-size: var(--text-lg);
+    --nav-item-padding: 0.25rem;
+
+    flex-direction: column;
+    gap: 0;
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+
+  .list > li {
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+/* Panel unrolls top-down in four frames, like an old game menu. */
+@keyframes reveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}

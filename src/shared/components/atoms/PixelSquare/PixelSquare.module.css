@@ -1,0 +1,15 @@
+.square {
+  display: inline-block;
+  flex-shrink: 0;
+  background: var(--primary);
+}
+
+.sm {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+.md {
+  width: 0.625rem;
+  height: 0.625rem;
+}
